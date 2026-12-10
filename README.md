@@ -35,7 +35,7 @@
 <!-- ══════════════════════════════════════════════════════════ -->
 <img src="./assets/headers/about.svg" width="100%" alt="About Me"/><table>
 <tr>
-<td width="60%" valign="top">Hey, I'm RIZYOX — 18-year-old French IT student and self-taught developer focused on cloud infrastructure, homelab virtualization, and full-stack engineering.
+<td width="100%" valign="top">Hey, I'm RIZYOX — 18-year-old French IT student and self-taught developer focused on cloud infrastructure, homelab virtualization, and full-stack engineering.
 - Profile — 18 y/o French IT Student & Autodidact Developer
 - Core Focus — Cloud Infrastructure, Virtualization (Proxmox VE) & Systems Architecture
 - Homelab & SysAdmin — Linux (Debian, Parrot OS), Docker, cloud-init automations
@@ -45,10 +45,6 @@
 "Stay curious, automate the repetitive, build reliable systems."
 
 </td>
-<td width="40%" align="center" valign="middle">
-  <br/>
-  <sub><b>Rimuru Tempest</b> // That Time I Got Reincarnated as a Slime</sub>
-</td>
 </tr>
 </table>
 <!-- ══════════════════════════════════════════════════════════ -->
@@ -56,11 +52,7 @@
 <!-- ══════════════════════════════════════════════════════════ -->
 <img src="./assets/headers/skills.svg" width="100%" alt="Tech Stack"/><table>
 <tr>
-<td width="38%" align="center" valign="middle">
-  <br/>
-  <sub><b>Roxy Migurdia</b> // Mushoku Tensei</sub>
-</td>
-<td width="62%" valign="top"><div align="center">
+<td width="100%" valign="top"><div align="center">
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=nodejs,docker,linux,debian,python,php,html,css,js,ts,react,git,github,bash,vscode&perline=8&theme=dark" alt="Tech Stack Icons"/>
 </a>
@@ -177,39 +169,8 @@ Vanilla PHP JavaScript Calendar UI CSS3
 </picture>
 
 
-<br/>
-<sub><b>Kirito</b> // Sword Art Online</sub>
 </div>
-<!-- ══════════════════════════════════════════════════════════ -->
-<!--  05 — FAVORITE ANIME                                      -->
-<!-- ══════════════════════════════════════════════════════════ -->
-<img src="./assets/headers/anime.svg" width="100%" alt="Favorite Anime"/>
 
-
-<table>
-<tr>
-<td align="center" width="25%" valign="top">
-  <br/>
-  <b>Sword Art Online</b><br/>
-  <sub>Virtual Reality & Code</sub>
-</td>
-<td align="center" width="25%" valign="top">
-  <br/>
-  <b>Mushoku Tensei</b><br/>
-  <sub>Magic Mastery & Growth</sub>
-</td>
-<td align="center" width="25%" valign="top">
-  <br/>
-  <b>Slime (Tensura)</b><br/>
-  <sub>Architecture & Leadership</sub>
-</td>
-<td align="center" width="25%" valign="top">
-  <br/>
-  <b>Witch Hat Atelier</b><br/>
-  <sub>Runic Glyphs & Curiosity</sub>
-</td>
-</tr>
-</table>
 <!-- ══════════════════════════════════════════════════════════ -->
 <!--  06 — CONNECT                                             -->
 <!-- ══════════════════════════════════════════════════════════ -->
