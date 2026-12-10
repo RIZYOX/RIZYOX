@@ -40,7 +40,6 @@
 - Core Focus — Cloud Infrastructure, Virtualization (Proxmox VE) & Systems Architecture
 - Homelab & SysAdmin — Linux (Debian, Parrot OS), Docker, cloud-init automations
 - Dev — Vanilla PHP, Node.js, TypeScript, Python, Discord bots
-- Anime Realm — SAO · Mushoku Tensei · Tensura · Witch Hat Atelier
 - Portfolio — rizyox.fr
 "Stay curious, automate the repetitive, build reliable systems."
 
@@ -172,7 +171,7 @@ Vanilla PHP JavaScript Calendar UI CSS3
 </div>
 
 <!-- ══════════════════════════════════════════════════════════ -->
-<!--  06 — CONNECT                                             -->
+<!--  05 — CONNECT                                             -->
 <!-- ══════════════════════════════════════════════════════════ -->
 <img src="./assets/headers/connect.svg" width="100%" alt="Connect"/><div align="center">
 <br/><a href="https://discord.com/users/rizyox_" target="_blank">
